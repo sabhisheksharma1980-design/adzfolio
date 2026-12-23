@@ -47,4 +47,19 @@
   faqItems.forEach(item => item.addEventListener('toggle', () => {
     if (item.open) faqItems.forEach(other => { if (other !== item) other.open = false; });
   }));
+
+  // Accessible portfolio project filters
+  const filters = document.querySelectorAll('.work-filter');
+  const projects = document.querySelectorAll('.work-card[data-category]');
+  filters.forEach(button => button.addEventListener('click', () => {
+    const selected = button.dataset.filter;
+    filters.forEach(item => {
+      const active = item === button;
+      item.classList.toggle('is-active', active);
+      item.setAttribute('aria-pressed', String(active));
+    });
+    projects.forEach(card => {
+      card.hidden = selected !== 'all' && card.dataset.category !== selected;
+    });
+  }));
 })();
