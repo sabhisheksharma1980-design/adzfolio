@@ -142,3 +142,53 @@ body.minimal-home{--ink:#111;--muted:#666;--paper:#fff;--line:#e8e8e8;background
 .minimal-contact-inner{grid-template-columns:1fr;gap:30px}.minimal-contact h2{font-size:60px}
 }
 @media(max-width:520px){.minimal-location{display:none}.minimal-hero h1{letter-spacing:-.075em}.hero-index-line{margin-top:55px}.work-art{height:260px}.work-card-wide .work-art{height:290px}.editorial-art-type{font-size:80px}.work-card-info h3{font-size:18px}.minimal-about,.minimal-toolkit,.minimal-contact{padding:75px 0}.work-section,.capabilities-section,.journal-section{padding-top:75px;padding-bottom:80px}}
+
+
+/* Adzfolio light theme */
+body.minimal-home{--ink:#25213a;--muted:#706b80;--paper:#fff;--line:#e9e4f2;background:#fff;color:#25213a}
+.minimal-home .announcement{background:#eee9ff;color:#51427f}
+.minimal-home .announcement a{color:#51427f}
+.minimal-home .site-header{background:rgba(255,255,255,.94);border-bottom:1px solid #eee9f5}
+.minimal-home .brand-mark{background:#7658d6;color:#fff;border-radius:10px;transform:rotate(-4deg)}
+.minimal-home .brand-mark span,.minimal-home .brand-period{color:#f5dc8a}
+.minimal-home .nav-cta{background:#7658d6;color:#fff;border-radius:7px}
+.minimal-hero h1 span,.minimal-section-head h2 span,.minimal-about h2 span,.minimal-toolkit h2 span,.journal-section h2 span{color:#8d79ca}
+.minimal-button{background:#7658d6;color:#fff;border-color:#7658d6;border-radius:7px}
+.minimal-button:hover{background:#fff;color:#7658d6}
+.minimal-hero .hero-index-line{border-color:#e9e4f2;color:#817b91}
+.work-art{border-radius:12px}
+.work-art-editorial{background:#eee9ff}
+.editorial-art-type span{color:#8d79ca}
+.work-art-search{background:#e6f0ff}
+.work-art-social{background:#ffe9df}
+.social-art-stack{background:#7658d6;box-shadow:18px 18px 0 #e3d9ff}
+.social-art-circle{color:#fff0c8}
+.work-art-creative{background:#f7f1d9}
+.creative-art-frame{background:#e9e2ff}
+.work-filter{border-color:#e5dfef;color:#625c70;border-radius:6px}
+.work-filter:hover,.work-filter.is-active{background:#7658d6;border-color:#7658d6}
+.minimal-about{background:#f7f5fc}
+.capability-list{border-color:#e9e4f2}
+.capability-list>a{border-color:#e9e4f2}
+.capability-list>a>span,.capability-list b{color:#7658d6}
+.minimal-toolkit{background:#f0ecfb;color:#25213a}
+.minimal-toolkit .minimal-eyebrow{color:#796b9c}
+.minimal-toolkit h2 span{color:#8d79ca}
+.minimal-toolkit p{color:#6f6980}
+.tool-tags span{border-color:#d9d0eb;color:#51476d;background:#fff}
+.journal-card{border-color:#e9e4f2;border-radius:10px}
+.journal-card:hover{background:#f7f4ff;border-color:#d8ccef}
+.journal-card>span{color:#8068c3}
+.minimal-contact{background:#eee9ff}
+.minimal-contact h2 span{color:#8d79ca}
+.minimal-button-light{background:#7658d6;color:#fff;border-color:#7658d6}
+.minimal-button-light:hover{background:#fff;color:#7658d6}
+.minimal-footer{background:#f7f5fc;color:#25213a}
+.minimal-footer .brand-mark{background:#7658d6;color:#fff}
+.minimal-footer .brand-mark span{color:#f5dc8a}
+.minimal-footer .brand-name{color:#25213a}
+.minimal-footer .footer-top>p,.minimal-footer .footer-links,.minimal-footer .footer-social{color:#706b80}
+.minimal-footer .footer-bottom{border-color:#e4deee;color:#817b91}
+.minimal-footer .footer-bottom a{color:#51427f}
+.minimal-home .nav-submenu{background:#fff;border-color:#eee9f5}
+.minimal-home .nav-submenu a:hover{background:#f2edff;color:#7658d6}
